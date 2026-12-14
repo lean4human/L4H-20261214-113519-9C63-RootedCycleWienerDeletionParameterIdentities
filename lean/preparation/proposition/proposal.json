@@ -1,0 +1,75 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Stationarity",
+      "id": "source-claim",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ t : ℤ, 1 ≤ t →\n    let n := cycleSize t\n    let b := removedDistance t\n    let k := branchCount t\n    let r := pendantCount t\n    4 ≤ n ∧ 1 ≤ b ∧ 2*b < n ∧ 1 ≤ k ∧ 0 ≤ r ∧\n    b*(b-1)+(n-b-1)*(n-b)=162*t^4 ∧\n    (-243*t^6+162*t^4-6*t^2)+(k-1)*81*t^4+r=0",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-9f4878cefd949e7779d45af446eddca13b1b7cad",
+  "reading": {
+    "en": {
+      "contribution": "The inequalities and equalities isolate the arithmetic used by the graph construction.",
+      "credit": "Andrey A. Dobrynin, On the Successive Removal of Šoltés Vertices, first arXiv edition, December 2026.",
+      "motivation": "The inequalities and equalities isolate the arithmetic used by the graph construction.",
+      "statement": "The integer parameters $n=18t^2$, $b=9t^2-3t$, $k=3t^2-1$, and $r=6t^2$ with $t\\ge1$ give valid sizes, equal before-and-after root transmissions, and zero deletion change in the displayed polynomial balance.",
+      "title": "Parameter balances for preserving the Wiener index under deletions"
+    },
+    "zh": {
+      "contribution": "这些不等式和等式给出图构造所用的算术条件。",
+      "credit": "Andrey A. Dobrynin，关于逐步删除 Šoltés 顶点的研究，二〇二六年十二月 arXiv 首版。",
+      "motivation": "这些不等式和等式给出图构造所用的算术条件。",
+      "statement": "对 $t\\ge1$，取整数参数 $n=18t^2$、$b=9t^2-3t$、$k=3t^2-1$、$r=6t^2$，得到合法的构造规模。删点前后根的距离和相同，式中给出的维纳指数差为零。",
+      "title": "逐步删点保持维纳指数的参数恒等式"
+    }
+  },
+  "repository": "lean4human/L4H-20261214-113519-9C63-RootedCycleWienerDeletionParameterIdentities",
+  "review_scope": {
+    "boundary_cases": "The full deletion and the empty deletion are both included when the claim quantifies subsets. Positive size restrictions are indicated in the target.",
+    "correspondence": {
+      "conclusion": "The integer parameters $n=18t^2$, $b=9t^2-3t$, $k=3t^2-1$, and $r=6t^2$ with $t\\ge1$ give valid sizes, equal before-and-after root transmissions, and zero deletion change in the displayed polynomial balance.",
+      "correspondence": "The inequalities and equalities isolate the arithmetic used by the graph construction.",
+      "definitions": "The source parameters and closed formulas use the same cycle size, deletion position and number of branches as the written constructions.",
+      "hypotheses": "The parameter ranges and identities are in the integers. The root transmission after deletion is checked in doubled form.",
+      "reviewer": "site-review-nlKImIxr44N7J21Kt8Me7gvfpQZi9eWtSold3Uyg5uo",
+      "scope": "Page 4, Section 5, Equation 7 and the parameter balances",
+      "source_statement": "Stationarity"
+    },
+    "dependencies": "Mathlib finite simple graphs, graph distance, graph isomorphism, finite types and sums.",
+    "domains": "Finite simple graphs and integer or natural-number parameters.",
+    "nonvacuity": "The eleven-cycle gives a known instance of the deletion property. The smallest displayed constructed graph has forty-one vertices.",
+    "preparer": "site-publication-9f4878cefd949e7779d45af446eddca13b1b7cad",
+    "reviewer": "site-review-nlKImIxr44N7J21Kt8Me7gvfpQZi9eWtSold3Uyg5uo",
+    "source_sha256": "7f3e41b5359ea9ee62754d9744dac9303c4c9471399284456fe112ea065970bb",
+    "target_digest": "2d9a4dd2fa7ac457ed631829056e755eaa0a5d9bba340b218d8c7106de2c6bf8"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Andrey A. Dobrynin"
+    ],
+    "locator": "Page 4, Section 5, Equation 7 and the parameter balances",
+    "path": "README.md",
+    "prior_credit": "Andrey A. Dobrynin, On the Successive Removal of Šoltés Vertices, first arXiv edition, December 2026.",
+    "revision": "9f4878cefd949e7779d45af446eddca13b1b7cad",
+    "sha256": "7f3e41b5359ea9ee62754d9744dac9303c4c9471399284456fe112ea065970bb"
+  },
+  "source_digest": "7f3e41b5359ea9ee62754d9744dac9303c4c9471399284456fe112ea065970bb",
+  "sources": {
+    "README.md": {
+      "sha256": "7f3e41b5359ea9ee62754d9744dac9303c4c9471399284456fe112ea065970bb"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen SimpleGraph\nopen scoped Sym2\n\ndef cycleSize (t : ℤ) : ℤ := 18 * t^2\n\ndef removedDistance (t : ℤ) : ℤ := 9 * t^2 - 3*t\n\ndef branchCount (t : ℤ) : ℤ := 3*t^2 - 1\n\ndef pendantCount (t : ℤ) : ℤ := 6*t^2\n\ndef wishpool_target_prop : Prop :=\n  ∀ t : ℤ, 1 ≤ t →\n    let n := cycleSize t\n    let b := removedDistance t\n    let k := branchCount t\n    let r := pendantCount t\n    4 ≤ n ∧ 1 ≤ b ∧ 2*b < n ∧ 1 ≤ k ∧ 0 ≤ r ∧\n    b*(b-1)+(n-b-1)*(n-b)=162*t^4 ∧\n    (-243*t^6+162*t^4-6*t^2)+(k-1)*81*t^4+r=0\n",
+    "state": "preparing",
+    "target_digest": "2d9a4dd2fa7ac457ed631829056e755eaa0a5d9bba340b218d8c7106de2c6bf8"
+  },
+  "target_id": "proposition"
+}

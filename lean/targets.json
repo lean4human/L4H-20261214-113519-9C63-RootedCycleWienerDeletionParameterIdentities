@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "2d9a4dd2fa7ac457ed631829056e755eaa0a5d9bba340b218d8c7106de2c6bf8",
-      "source": {
-        "revision": "9f4878cefd949e7779d45af446eddca13b1b7cad",
-        "path": "README.md",
-        "sha256": "7f3e41b5359ea9ee62754d9744dac9303c4c9471399284456fe112ea065970bb",
-        "authors": [
-          "Andrey A. Dobrynin"
-        ],
-        "locator": "Page 4, Section 5, Equation 7 and the parameter balances",
-        "prior_credit": "Andrey A. Dobrynin, On the Successive Removal of Šoltés Vertices, first arXiv edition, December 2026."
-      },
       "reading": {
         "en": {
           "statement": "The integer parameters $n=18t^2$, $b=9t^2-3t$, $k=3t^2-1$, and $r=6t^2$ with $t\\ge1$ give valid sizes, equal before-and-after root transmissions, and zero deletion change in the displayed polynomial balance.",
@@ -35,7 +23,43 @@
           "title": "逐步删点保持维纳指数的参数恒等式",
           "value": "这些不等式和等式给出图构造所用的算术条件。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The full deletion and the empty deletion are both included when the claim quantifies subsets. Positive size restrictions are indicated in the target.",
+        "correspondence": {
+          "conclusion": "The integer parameters $n=18t^2$, $b=9t^2-3t$, $k=3t^2-1$, and $r=6t^2$ with $t\\ge1$ give valid sizes, equal before-and-after root transmissions, and zero deletion change in the displayed polynomial balance.",
+          "correspondence": "The inequalities and equalities isolate the arithmetic used by the graph construction.",
+          "definitions": "The source parameters and closed formulas use the same cycle size, deletion position and number of branches as the written constructions.",
+          "hypotheses": "The parameter ranges and identities are in the integers. The root transmission after deletion is checked in doubled form.",
+          "reviewer": "site-review-nlKImIxr44N7J21Kt8Me7gvfpQZi9eWtSold3Uyg5uo",
+          "scope": "Page 4, Section 5, Equation 7 and the parameter balances",
+          "source_statement": "Stationarity"
+        },
+        "dependencies": "Mathlib finite simple graphs, graph distance, graph isomorphism, finite types and sums.",
+        "domains": "Finite simple graphs and integer or natural-number parameters.",
+        "evidence": {
+          "audit_sha256": "e21ad25878f3af8bc0ef13591f4dfa7e6690536bb9ec9f374976119274f9231b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "edddb5d81403aa3ed53ed94082b63f8dce43900134251bef28437ddf3475ca71"
+        },
+        "nonvacuity": "The eleven-cycle gives a known instance of the deletion property. The smallest displayed constructed graph has forty-one vertices.",
+        "preparer": "site-publication-9f4878cefd949e7779d45af446eddca13b1b7cad",
+        "reviewer": "site-review-nlKImIxr44N7J21Kt8Me7gvfpQZi9eWtSold3Uyg5uo",
+        "source_sha256": "7f3e41b5359ea9ee62754d9744dac9303c4c9471399284456fe112ea065970bb",
+        "target_digest": "2d9a4dd2fa7ac457ed631829056e755eaa0a5d9bba340b218d8c7106de2c6bf8"
+      },
+      "source": {
+        "authors": [
+          "Andrey A. Dobrynin"
+        ],
+        "locator": "Page 4, Section 5, Equation 7 and the parameter balances",
+        "path": "README.md",
+        "prior_credit": "Andrey A. Dobrynin, On the Successive Removal of Šoltés Vertices, first arXiv edition, December 2026.",
+        "revision": "9f4878cefd949e7779d45af446eddca13b1b7cad",
+        "sha256": "7f3e41b5359ea9ee62754d9744dac9303c4c9471399284456fe112ea065970bb"
+      },
+      "state": "ready",
+      "target_digest": "2d9a4dd2fa7ac457ed631829056e755eaa0a5d9bba340b218d8c7106de2c6bf8"
     }
   }
 }
