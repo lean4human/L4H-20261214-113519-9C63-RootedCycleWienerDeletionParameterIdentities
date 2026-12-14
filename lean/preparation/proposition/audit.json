@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "t 等于一给出十八阶圈、距离六、两分支、六叶",
+      "clause": "source-claim",
+      "conclusion": "两段路径的传输和等于原圈根传输，代入平衡式后的删除差为零",
+      "definitions": "b、周期阶数、分支数及叶数均是第四页式七里的整式",
+      "dependencies": "使用整数幂及乘加。新根传输倍数和旧根传输倍数均为一百六十二乘四次幂",
+      "hypotheses": "t 正保证阶数至少四，b 正且严格小于半圈，分支和叶数满足构造条件",
+      "nonvacuity": "最小参数的整数计算直接给出目标双方相等，因此条件有实例",
+      "quantifiers": "使用所有大于等于一的整数 t，四个参数均由同一 t 定义",
+      "scope_and_credit": "第四页先由式四至式六归约，再在式七选取参数。此目标覆盖代数平衡",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "edddb5d81403aa3ed53ed94082b63f8dce43900134251bef28437ddf3475ca71",
+  "repository": "lean4human/L4H-20261214-113519-9C63-RootedCycleWienerDeletionParameterIdentities",
+  "reviewer_operation": "site-review-nlKImIxr44N7J21Kt8Me7gvfpQZi9eWtSold3Uyg5uo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "使用所有大于等于一的整数 t，四个参数均由同一 t 定义。b、周期阶数、分支数及叶数均是第四页式七里的整式。t 正保证阶数至少四，b 正且严格小于半圈，分支和叶数满足构造条件。两段路径的传输和等于原圈根传输，代入平衡式后的删除差为零。t 等于一给出十八阶圈、距离六、两分支、六叶。最小参数的整数计算直接给出目标双方相等，因此条件有实例。使用整数幂及乘加。新根传输倍数和旧根传输倍数均为一百六十二乘四次幂。第四页先由式四至式六归约，再在式七选取参数。此目标覆盖代数平衡",
+  "source_digest": "7f3e41b5359ea9ee62754d9744dac9303c4c9471399284456fe112ea065970bb",
+  "target_id": "proposition"
+}
