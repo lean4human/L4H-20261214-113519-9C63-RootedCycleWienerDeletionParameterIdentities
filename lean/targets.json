@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-113519-9C63-RootedCycleWienerDeletionParameterIdentities",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "2d9a4dd2fa7ac457ed631829056e755eaa0a5d9bba340b218d8c7106de2c6bf8",
+      "source": {
+        "revision": "9f4878cefd949e7779d45af446eddca13b1b7cad",
+        "path": "README.md",
+        "sha256": "7f3e41b5359ea9ee62754d9744dac9303c4c9471399284456fe112ea065970bb",
+        "authors": [
+          "Andrey A. Dobrynin"
+        ],
+        "locator": "Page 4, Section 5, Equation 7 and the parameter balances",
+        "prior_credit": "Andrey A. Dobrynin, On the Successive Removal of Šoltés Vertices, first arXiv edition, December 2026."
+      },
+      "reading": {
+        "en": {
+          "statement": "The integer parameters $n=18t^2$, $b=9t^2-3t$, $k=3t^2-1$, and $r=6t^2$ with $t\\ge1$ give valid sizes, equal before-and-after root transmissions, and zero deletion change in the displayed polynomial balance.",
+          "title": "Parameter balances for preserving the Wiener index under deletions",
+          "value": "The inequalities and equalities isolate the arithmetic used by the graph construction."
+        },
+        "zh": {
+          "statement": "对 $t\\ge1$，取整数参数 $n=18t^2$、$b=9t^2-3t$、$k=3t^2-1$、$r=6t^2$，得到合法的构造规模。删点前后根的距离和相同，式中给出的维纳指数差为零。",
+          "title": "逐步删点保持维纳指数的参数恒等式",
+          "value": "这些不等式和等式给出图构造所用的算术条件。"
+        }
+      }
+    }
+  }
 }
